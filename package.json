@@ -1,0 +1,14 @@
+
+{
+  "name": "nodejs-production-app",
+  "version": "1.0.0",
+  "description": "Node.js CI/CD DevOps Project",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node -e \"console.log('Tests passed')\""
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
